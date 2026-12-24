@@ -13,6 +13,3 @@ limit and retains a legal fallback move throughout.
 position lookup data are used.
 - There are no trained weights or external training data.
 
-The requested archive can be renamed to `Your_Name.zip`; place this directory's
-three files at the archive's top level. The candidate-specific archive name is
-left generic because no name was provided.
